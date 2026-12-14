@@ -16,6 +16,7 @@ https://argatuflorin.github.io/EMEC/
 | L06 | Frecvența și nesimetria | `L06/EMEC_L06_Frecventa_Nesimetrie_v1.1.html` |
 | L07 | Analizorul transparent – achiziția sincronizată | `L07/EMEC_L07_Analizor_Transparent_v1.0.html` |
 | L08 | Prelucrarea numerică în analizor | `L08/EMEC_L08_Prelucrare_Numerica_v1.0.html` |
+| L09 | Agregarea în timp și marcarea datelor | `L09/EMEC_L09_Agregare_Marcare_v1.0.html` |
 
 Repository-ul este oglinda folderului „06 – GITHUB & SIMULATOARE” din Google Drive; denumirile urmează STANDARD DENUMIRI ACADEMIC (DISC_L0x_Tema_vX.Y). Testele și materialele profesorului nu se publică aici. `EMEC_Trifazat_Armonici.html` redirecționează către L04, pentru linkurile vechi.
 
